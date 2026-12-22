@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,841 · **Forks**: 452 · **Open issues**: 1,625 · **Contributors**: 177
+- **Stars**: 3,842 · **Forks**: 382 · **Open issues**: 1,625 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 309 · **Open PRs**: 0 · **Closed issues**: 1601 · **Open issues**: 24 · **Commits**: 2551
+- **Releases**: 0 · **Merged PRs**: 310 · **Open PRs**: 0 · **Closed issues**: 1601 · **Open issues**: 24 · **Commits**: 2553
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 3 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-22 | 0 | 11 | 0 | 5 | 1 | 11 |
-| last180d | 2026-06-24 | 0 | 17 | 0 | 9 | 1 | 20 |
-| 360d | 2025-12-26 | 0 | 22 | 0 | 16 | 2 | 25 |
-| last720d | 2024-12-31 | 0 | 43 | 0 | 37 | 2 | 90 |
+| 30d | 2026-11-22 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-23 | 0 | 4 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-23 | 0 | 11 | 0 | 3 | 1 | 12 |
+| last180d | 2026-06-25 | 0 | 18 | 0 | 9 | 1 | 21 |
+| 360d | 2025-12-27 | 0 | 23 | 0 | 16 | 2 | 26 |
+| last720d | 2025-01-01 | 0 | 44 | 0 | 37 | 2 | 92 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flake8 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:04Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:44Z._
