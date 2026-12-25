@@ -24,16 +24,6 @@ x install flake8
 | ForgeConfig | 66 | 0 | 8 | 1 |
 | Text | 0 | 31 | 2 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.2 / 10**
-
-评分最低的几项:
-
-- **CII-Best-Practices** (0/10) — no badge detected
-- **Signed-Releases** (-1/10) — no releases found
-- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/pycqa/flake8>
@@ -42,22 +32,22 @@ x install flake8
 
 ## 流行度
 
-- **Star**: 3,842 · **Fork**: 383 · **开放 issue**: 1,625 · **贡献者**: 177
+- **Star**: 3,841 · **Fork**: 383 · **开放 issue**: 1,626 · **贡献者**: 177
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 310 · **开放 PR**: 0 · **已关闭 issue**: 1601 · **开放 issue**: 24 · **提交数**: 2553
+- **发布数**: 0 · **已合并 PR**: 310 · **开放 PR**: 0 · **已关闭 issue**: 1602 · **开放 issue**: 24 · **提交数**: 2553
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 4 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-25 | 0 | 11 | 0 | 2 | 1 | 12 |
-| last180d | 2026-06-27 | 0 | 18 | 0 | 9 | 1 | 21 |
-| 360d | 2025-12-29 | 0 | 23 | 0 | 16 | 2 | 26 |
-| last720d | 2025-01-03 | 0 | 44 | 0 | 37 | 2 | 92 |
+| 30d | 2026-11-25 | 0 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-26 | 0 | 4 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-26 | 0 | 11 | 0 | 3 | 1 | 12 |
+| last180d | 2026-06-28 | 0 | 18 | 0 | 10 | 1 | 21 |
+| 360d | 2025-12-30 | 0 | 23 | 0 | 17 | 2 | 26 |
+| last720d | 2025-01-04 | 0 | 44 | 0 | 38 | 2 | 92 |
 
 ## 改进这些数据
 
@@ -68,4 +58,4 @@ flake8 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:20:40Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:23:26Z._
